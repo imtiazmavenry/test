@@ -1,0 +1,20 @@
+[0;1;32m●[0m apache2.service - The Apache HTTP Server
+     Loaded: loaded (]8;;file://webmavenry/usr/lib/systemd/system/apache2.service/usr/lib/systemd/system/apache2.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Thu 2026-01-08 16:01:22 +06; 1min 20s ago
+       Docs: ]8;;https://httpd.apache.org/docs/2.4/https://httpd.apache.org/docs/2.4/]8;;
+    Process: 27425 ExecStart=/usr/sbin/apachectl start (code=exited, status=0/SUCCESS)
+   Main PID: 27428 (apache2)
+      Tasks: 6 (limit: 9242)
+     Memory: 12.9M (peak: 13.1M)
+        CPU: 65ms
+     CGroup: /system.slice/apache2.service
+             ├─[0;38;5;245m27428 /usr/sbin/apache2 -k start[0m
+             ├─[0;38;5;245m27430 /usr/sbin/apache2 -k start[0m
+             ├─[0;38;5;245m27431 /usr/sbin/apache2 -k start[0m
+             ├─[0;38;5;245m27432 /usr/sbin/apache2 -k start[0m
+             ├─[0;38;5;245m27433 /usr/sbin/apache2 -k start[0m
+             └─[0;38;5;245m27434 /usr/sbin/apache2 -k start[0m
+
+Jan 08 16:01:22 webmavenry systemd[1]: Starting apache2.service - The Apache HTTP Server...
+Jan 08 16:01:22 webmavenry apachectl[27427]: AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.1.1. Set the 'ServerName' directive globally to suppress this message
+Jan 08 16:01:22 webmavenry systemd[1]: Started apache2.service - The Apache HTTP Server.
